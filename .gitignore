@@ -1,0 +1,15 @@
+# Gradle e compilazione
+build/
+.gradle/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Varie
+node_modules/
+*.log
+HELP.md
+.DS_Store
