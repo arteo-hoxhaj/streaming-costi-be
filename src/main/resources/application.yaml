@@ -2,7 +2,7 @@ spring:
   application:
     name: webapp
   datasource:
-    url: jdbc:mysql://localhost:3306/webapp
+    url: jdbc:mysql://localhost:3307/webapp
     username: webappuser
     password: webapppassword
     driver-class-name: com.mysql.cj.jdbc.Driver
